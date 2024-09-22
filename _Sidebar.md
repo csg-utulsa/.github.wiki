@@ -1,4 +1,5 @@
 ## General
+ - ### [General Policies]()
  - ### [Assignment Guidelines](ASSIGNMENT-GUIDELINES)
  - ### Itch.io Submissions
    - ### Print-to-Play Submissions
