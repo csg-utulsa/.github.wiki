@@ -25,7 +25,15 @@ Below is an example of how the general settings for an **itch.io** game submissi
 <img src="https://github.com/user-attachments/assets/cf8aeef1-d913-41a3-89c3-1f6250e6ddcd" width="75%" height="auto" alt="Itch.io WebGL Upload Settings"/>
 
 ## Game Description:
-- Follow the **required format for the game description** and ensure it provides clear instructions on how to play.
+- Follow the **required format for the game description** which should include:
+  - Game Title
+  - Platform
+  - Genre
+  - Rating
+  - Target Market
+  - Game Overview
+  - Instructions
+  - Game Designer and/or Team
 
 <img src="https://github.com/user-attachments/assets/77667af3-8ef1-4193-91f5-51f99133a08a" width="75%" height="auto" alt="Itch.io Game Description"/>
 
