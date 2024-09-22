@@ -37,6 +37,9 @@ Below is an example of how the general settings for an **itch.io** game submissi
 
 <img src="https://github.com/user-attachments/assets/77667af3-8ef1-4193-91f5-51f99133a08a" width="75%" height="auto" alt="Itch.io Game Description"/>
 
+- Set the **Genre** of the game
+- Include various **tags** to allow for the game to be searchable. 
+
 ## Public Setting:
 - The game **MUST BE SET TO `PUBLIC`**. 
   - Failing to do so **will result in a ZERO**, as only public games can be graded.
