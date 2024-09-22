@@ -1,6 +1,6 @@
 ## General
- - [Assignment Guidelines](ASSIGNMENT-GUIDELINES)
- - Itch.io Submissions
+ - ### [Assignment Guidelines](ASSIGNMENT-GUIDELINES)
+ - ### Itch.io Submissions
    - Print-to-Play Submissions
    - [WebGL Submissions](WebGL-Itch.io-Submission)
 ## Courses
