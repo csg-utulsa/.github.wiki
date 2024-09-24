@@ -2,6 +2,7 @@
  - ### [General Policies]()
  - ### [Assignment Guidelines](ASSIGNMENT-GUIDELINES)
  - ### Itch.io Submissions
+   - ### [Itch.io Portfolio](Itch.io-Portfolio)
    - ### Print-to-Play Submissions
    - ### [WebGL Submissions](WebGL-Itch.io-Submission)
 ## Courses
