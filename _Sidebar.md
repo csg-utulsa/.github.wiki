@@ -5,5 +5,7 @@
    - ### [Itch.io Portfolio](Itch.io-Portfolio)
    - ### Print-to-Play Submissions
    - ### [WebGL Submissions](WebGL-Itch.io-Submission)
+ - ### [Game Design Docs](game-design-docs)
+   - ### [Game Breif Template](breif-temp)
 ## Courses
  - ### [CSG3023](https://github.com/CSG-3023/.github/wiki)
