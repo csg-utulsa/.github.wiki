@@ -6,6 +6,6 @@
    - ### Print-to-Play Submissions
    - ### [WebGL Submissions](WebGL-Itch.io-Submission)
  - ### [Game Design Docs](game-design-docs)
-   - ### [Game Brief Template](brief-temp)
+   - ### [Game Brief Template](Game-Brief-Template)
 ## Courses
  - ### [CSG3023](https://github.com/CSG-3023/.github/wiki)
