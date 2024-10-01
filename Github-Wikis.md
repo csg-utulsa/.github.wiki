@@ -50,7 +50,7 @@ Wikis present information in bite-sized pieces, linking related content and faci
 #### 8. Editing Existing Pages:
    - To edit an existing page, navigate to that page and click the **"Edit"** button. Make your changes, then save them as described above.
 
-### Custom Sidebar
+## Custom Sidebar
 The wiki sidebar organizes pages alphabetically by default. You can create a default sidebar and set the order by manually linking to the pages, in the order and format you would like them presented. 
 
 ![Custom Wiki Sidebar](https://github.com/user-attachments/assets/28b362ae-1b51-4865-992a-bf8334ec6f9d)
