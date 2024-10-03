@@ -50,21 +50,49 @@ Second of two-course sequence game development and production. Continue developm
 
 # CSG Electives Courses
 
-## CSG 3613 Exploration in Gaming Technology
+Students enrolled in the Bachelor of Science in Computer Simulation and Gaming (B.S.C.S.G.) program are required to complete a minimum of 8 elective courses in Computer Simulation and Gaming (CSG), totaling 24 credits. These elective courses may be chosen from any of the following specialization areas: Game Design, Game Art & Animation, Game Development, Sound Design, and Game Production. Students have the flexibility to select CSG electives from multiple specialization areas, with no restrictions on the number of courses per specialization. Additionally, students who choose to complete 4 or more electives from a single specialization area may qualify for an additional minor. 
+
+For further guidance on this option, students are encouraged to consult with their faculty advisor.
+
+
+## Game Design 
+
+### CSG 3613 Exploration in Gaming Technology
 `Prerequisite: CSG 3023 or CS 3023`
 
 Exploration of the evolution of computer games.  Focus on new and emerging simulation and gaming technologies. Emphasis on research and development.  Course may be repeated with a different technology focus.
 
-## CSG 4033 Game Engine Design
+### CSG 3863 Special Topics in Computer Simulation & Gaming 
+`Prerequisite: Instructor's Permission`
+
+Special Topics in Computer Simulation & Gaming
+
+## Game Development
+
+### CSG 4033 Game Engine Design
 `Prerequisites: CSG 3013 / CS 4613`
 
 Students will learn to design, write, test, and document a 3D game engine written in C++. Good design and implementation are emphasized. Students will also learn mathematics for graphical applications, tricks and tactics for memory management, and how to work directly with graphic cards. 
 
-## CSG 4293 Game Assets: 3D Character Design
+## Art & Animation 
+### CSG 4293 Game Assets: 3D Character Design
 `Prerequisite: CSG 4283 or CSG 4283` | `Synonymous courses: ART 4293`
 
 Advanced 3D game asset creation focusing on 3D character design and animation. Advanced modeling techniques, character rigging, and character animation. Rigging of bipedal characters, creatures, and props for animation. Exploration of techniques for 3D scanning and motion capture. 
 
+## Sound Design 
+
+### CSG 3413 Introduction to Video Game Scoring 
+`Prerequisite: Instructor's Permission` | `Synonymous courses: MUS 3413 / FLM 3413`
+
+Introduction to Video Game Scoring covers compositional, technical, and professional aspects of video game music. Students learn the basics of working with a digital audio workstation and audio middleware, explore theoretical perspectives and historical trends, and become familiar with business and career aspects of video game music. Coursework includes composing game cues, analysis of game scores, and completion of technical lessons on implementation software. 
+
+### CSG 4313 Advanced Video Game Scoring
+`Prerequisite: CSG 3413 or MUS 3413 or FLM 3413` | `Synonymous courses: MUS 4313 / FLM 4313`
+
+Advanced Video Game Scoring covers interactive scoring techniques, using audio middleware technologies, and analysis of video game music. Topics include adaptive scoring techniques, working in a game engine, and advanced techniques using a digital audio workstation. The semester culminates in a collaboration with CSG-4013: Game Production Development II, in which students provide audio assets and implement a sound engine into a game engine.
+
+## Game Production
 
 
 
