@@ -1,4 +1,9 @@
+The Bachelor of Science in Computer Simulation and Gaming (B.S.C.S.G.) program at the Tandy School of Computer Science, University of Tulsa, merges computer science, art, music, film, storytelling, and Extended Reality (XR) into an engaging hands-on experience. Students gain broad skills and deep specialization through our T-shaped learning approach, exploring game programming, 3D graphics, and immersive user experiences. This prepares them for success across diverse fields, including entertainment, education, healthcare, and aerospace.
+
 # CSG Core Courses
+> **The Computer Simulation and Gaming (CSG) features a core of 30 credit hours across 10 courses, providing a wide range of industry-relevant skills essential for today’s digital landscape. This core structure enables students to build a solid foundation while also allowing them to delve deeply into specific areas of interest through specialized electives. This combination of breadth and depth empowers graduates to adapt to various roles and challenges in the rapidly evolving creative industries.**
+>
+
 ## CSG 1003 Game Design Concepts 
 An introduction to the technical and creative aspects of game development. Core principles of game design, including gameplay, game mechanics, game interface, the player-centric approach, and the game development process. Students learn to develop games utilizing industry-standard software.
 
@@ -47,12 +52,52 @@ Implementation of the game development process. Engaging gameplay, comprehensive
 
 Second of two-course sequence game development and production. Continue development and production project began in CSG 4003 Game Development & Production I. Emphasis on the production and post-production phases of game development. Includes game development, level design, asset creation, and animation. Work collaboratively to develop engaging gameplay, comprehensive game mechanics, game story, and character progression.
 
+***
 
-# CSG Electives Courses
+# Built-In CS Minor 
+> **The Computer Simulation and Gaming (CSG) program includes a built-in Computer Science (CS) minor, which serves as a valuable asset by enhancing students' technical proficiency and deepening their understanding of foundational computer science principles. This minor equips students with essential skills in programming, algorithms, and software development, complementing their specialized training in simulation and gaming. From a T-shaped learning perspective, these competencies are vital; they provide students with a solid technical base that enhances their creative endeavors. By integrating these core computer science skills with their artistic and design-oriented studies, graduates are better prepared to tackle complex challenges in the industry, collaborate effectively with interdisciplinary teams, and innovate within their fields.**
+>
 
-Students enrolled in the Bachelor of Science in Computer Simulation and Gaming (B.S.C.S.G.) program are required to complete a minimum of 8 elective courses in Computer Simulation and Gaming (CSG), totaling 24 credits. These elective courses may be chosen from any of the following specialization areas: Game Design, Game Art & Animation, Game Development, Sound Design, and Game Production. Students have the flexibility to select CSG electives from multiple specialization areas, with no restrictions on the number of courses per specialization. Additionally, students who choose to complete 4 or more electives from a single specialization area may qualify for an additional minor. 
+### CS 1043 Introduction to Programming and Problem-solving 
+`Corequisite: MATH 1163 / CS 1040 (non-credit lab)`
 
-For further guidance on this option, students are encouraged to consult with their faculty advisor.
+A disciplined introductory approach to problem-solving methods and algorithm development using procedural and object-oriented programming techniques. Course includes lecture and weekly laboratory assignments. Students learn to write, debug, test, and document code with the Java programming language. 
+
+
+### CS 3013 Discrete Mathematics 
+`Prerequisite: MATH 1163 ` | `Synonymous courses: MATH 3013`
+
+Theory and applications of mathematical models fundamental to analysis of discrete problems. Introduction to set theory, relations and functions. Principles of counting and other combinatorial problems. Introduction to graph theory and its application to algorithm analysis. Formal logic, methods of proof and correctness of algorithms. Recursion and recursive definitions.
+
+### CS 2003 Fundamentals of Algorithm and Computer Applications
+`Prerequisite: CS 1043 (minimum grade C)` | `Corequisite: CS 2000 (non-credit lab)`
+
+A disciplined introductory approach to problem-solving methods and algorithm development using procedural and object-oriented programming techniques. Course includes lecture and weekly laboratory assignments. Students learn to write, debug, test, and document code with the Java programming language. 
+
+### CS 2123 Data Structures 
+`Prerequisite: CS 2003 (minimum grade C) or DS 2113 (minimum grade C) `
+
+Concepts of data structures with analysis, B trees, AVL trees, Splay trees, etc. Recurrence formulas, hashing, and algorithm analysis. Emphasis on various algorithm techniques: backtracking, branch and bound, dynamic programming, simulated annealing, etc. Students will write programs in C++, Python or Java.
+
+### CS 3513 Software Engineering
+`Prerequisite: CS 2123 or CYBR 2013`
+
+Formal and semi-formal methods of specification, design, validation, and maintenance will be explored as engineering processes in the development and deployment of software systems.
+
+### CS 4053 Interaction Design 
+`Prerequisite: CS 2003`
+
+A cross-disciplinary, practical, and process-oriented approach to Human-Computer Interaction which focuses on how to design interactive products that enhance and extend the way people communicate, interact, and work. Introduces tools and techniques of HCI including the skills of task analysis, and analytic and empirical evaluation methods, and provides a systematic approach to design.
+
+***
+
+
+# CSG Specialized Electives
+
+> **Students enrolled in the Computer Simulation and Gaming (CSG) program are required to complete a minimum of 8 elective courses in Computer Simulation and Gaming (CSG), totaling 24 credits. These elective courses may be chosen from any of the following specialization areas: Game Design, Game Art & Animation, Game Development, Sound Design, and Game Production. Students have the flexibility to select CSG electives from multiple specialization areas, with no restrictions on the number of courses per specialization. **
+>
+>** Additionally, students who choose to complete 4 or more electives from a single specialization area may qualify for an additional minor. For further guidance on this option, students are encouraged to consult with their faculty advisor.**
+>
 
 
 ## Game Design 
