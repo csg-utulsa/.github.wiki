@@ -6,7 +6,7 @@ Any work turned in after the designated due date **WILL NOT** be graded and will
 ## :warning: Use of Commercial Materials and Content Guidelines 
 Students are **prohibited from using copyrighted content**, including graphics, audio, characters, or proprietary software, in their work. 
 
-Use of **free assets and open-source libraries is allowed if properly cited**, but at least **80% of the work must be original**. 
+Use of **free assets and open-source libraries is allowed if properly cited** and documented in the student's submission. This includes providing the source of the asset and specifying how it was used in the project. At least **80% of the work must be original**. 
 
 Additionally, **all materials must be suitable for all ages**, avoiding offensive language, graphic content, or suggestive themes. For questionable content, obtain instructor approval. For more details, see the course policies.
 
