@@ -12,7 +12,7 @@ This model helps designers align gameplay with audience expectations and ensures
 ## Assignment Instructions  
 To analyze a video game by exploring its mechanics, dynamics, and engagement with players while considering the target audience and player experience goals.
 
-### 1. RESEARCH: CHOOSING A GAME
+### 1. RESEARCH: CHOOSING A GAME :video_game:
 
 Begin by selecting a video game that you enjoy or are interested in analyzing. As you prepare for your analysis, familiarize yourself with the game’s mechanics, story, and player community. 
 
@@ -24,7 +24,7 @@ Begin by selecting a video game that you enjoy or are interested in analyzing. A
 
 ---
 
-### 2. ASSESSMENT: PLAYING THE GAME
+### 2. ASSESSMENT: PLAYING THE GAME :thinking:
 Spend time playing the game through the lens of a game designer. Even if you’ve played it before, approach it with a critical mindset, examining how its core mechanics, dynamics, and engagement strategies come together. As you play, take note of the following:
 
 - What are the core mechanics of the game?
@@ -35,7 +35,7 @@ Spend time playing the game through the lens of a game designer. Even if you’v
 
 ---
 
-### 3. WRITE: GAME ANALYSIS
+### 3. WRITE: GAME ANALYSIS :memo:
 Write a concise analysis (300-500 words) of your chosen game, covering the following sections:
 
 1. **Target Audience:**
