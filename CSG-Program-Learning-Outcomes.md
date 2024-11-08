@@ -10,6 +10,10 @@
 - **Principles and practices of security and privacy in computing.** 
     - **Identify security risks and privacy concerns within game and simulation environments** (i.e.computing problems) 
     - **Apply relevant computing principles and techniques to safeguard** user data and maintain system integrity.
+
+  - **_Apply interdisciplinary knowledge_** _from areas such as the creative arts, humanities, social sciences, and natural sciences to analyze problems.**[Quad 1: Creative Arts]**_
+  - **_Leverage concepts from the creative arts_** _to inform problem-solving approaches and design innovative solutions in computing contexts. **[Quad 1: Creative Arts]**_
+
 ---
 
 ### PLO2: Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of the program’s discipline.
@@ -26,6 +30,7 @@
   - **Recognize and use Unity Special Folders**: Adhere to Unity’s best practices by using special folders when appropriate for optimal project management.
   - **Implement proper asset folder structure**: Maintain clear and organized project directories, facilitating team collaboration and ease of access.
 
+- **_Integrate interdisciplinary perspectives_** _in the design and implementation of computing solutions, considering the influence of social, cultural, and historical factors on system design and user experience. **[Quad 3: Social Sciences]**_
 
 
 ---
@@ -66,7 +71,7 @@
     - **Create and maintain a portfolio** that demonstrates principles, techniques, and skills applicable to the industry.
 
 - **_Evaluate the social, cultural, and ethical contexts_** _of the field, assessing how these factors influence the creation and use of technologies. **[Quad 3: Social Sciences]**_
-- **_Apply scientific and ethical principles_** _in the field of practice to ensure that solutions meet both professional and societal standards. _[Quad 4: Natural and Applied Sciences]__
+- **_Apply scientific and ethical principles_** _in the field of practice to ensure that solutions meet both professional and societal standards. _**[Quad 4: Natural and Applied Sciences]**__
 
 - **Recognize roles and career opportunities within the industry**:
   - **Identify key roles** (e.g., development, design, project management) and required skills across the industries.
