@@ -11,8 +11,8 @@
     - **Identify security risks and privacy concerns within game and simulation environments** (i.e.computing problems) 
     - **Apply relevant computing principles and techniques to safeguard** user data and maintain system integrity.
 
-  - **_Apply interdisciplinary knowledge_** _from areas such as the creative arts, humanities, social sciences, and natural sciences to analyze problems.**[Quad 1: Creative Arts]**_
-  - **_Leverage concepts from the creative arts_** _to inform problem-solving approaches and design innovative solutions in computing contexts. **[Quad 1: Creative Arts]**_
+- **_Apply interdisciplinary knowledge_** _from areas such as the creative arts, humanities, social sciences, and natural sciences to analyze problems.**[Quad 1: Creative Arts]**_
+- **_Leverage concepts from the creative arts_** _to inform problem-solving approaches and design innovative solutions in computing contexts. **[Quad 1: Creative Arts]**_
 
 ---
 
