@@ -1,22 +1,26 @@
 ## Computer Simulation & Gaming (CSG) Program Learning Outcomes 
 
 ### PLO1: Analyze a complex computing problem and apply principles of computing and other relevant disciplines to identify solutions.
-- **Exhibit critical and design thinking **
-  - **Develop original, creative, and thought-provoking ideas** derived from existing knowledge
-      - Analyze work based on concepts, ideas, techniques, processes, and experiences
-      - Evaluate using constructive criticism and methods for critiquing
-      - Make revisions based on constructive criticism
+- **Exhibit critical and design thinking**
+    - **Develop original, creative, and thought-provoking ideas** derived from existing knowledge
+        - Analyze work based on concepts, ideas, techniques, processes, and experiences
+        - Evaluate using constructive criticism and methods for critiquing
+       - Make revisions based on constructive criticism
+- **Evaluate the impact of interactive systems (i.e. computing solutions) on the environment, society, and individuals**, considering both local and global implications.
+- **Principles and practices of security and privacy in computing.** 
+    - **Identify security risks and privacy concerns within game and simulation environments** (i.e.computing problems) 
+    - ** Apply relevant computing principles and techniques to safeguard** user data and maintain system integrity.
 ---
 
 ### PLO2: Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of the program’s discipline.
--**_Demonstrate conceptual and technical competency_** _within one or more aspects of the visual arts. **[ART]**_   
-     - **Apply design principles**: Use principles such as balance, contrast, and color theory to create engaging and functional artwork.
+- **_Demonstrate conceptual and technical competency_** _within one or more aspects of the visual arts. **[ART]**_   
+    - **Apply design principles**: Use principles such as balance, contrast, and color theory to create engaging and functional artwork.
     - **Create and refine digital assets**: Produce textures, models, and animations using industry-standard software like Photoshop and Unity.
     - **Develop visual storytelling skills**: Utilize composition, framing, and visual cues to guide viewer understanding and emotion.
-    - **Adapt artistic style**: Modify the artistic style to meet project requirements, ranging from realistic to stylized artwork.
+    - **Adapt artistic style**: Modify the artistic style to meet project requirements, ranging from realistic to stylized artwork
     - **Utilize industry-standard workflows**: Follow established workflows for asset creation, ensuring compatibility and optimization across platforms.
 
-- Utilize ideation techniques (e.g., brainstorming, mind mapping) to generate a wide range of creative solutions to a given problem.
+- **Utilize ideation techniques** (e.g., brainstorming, mind mapping) to generate a wide range of creative solutions to a given problem.
 - **Incorporate interdisciplinary approaches**, including user experience (UX) and human-centered design, to address complex problems in computing and technology.
 - **Evaluate and adapt solutions based on real-world user feedback**, ensuring solutions meet the needs and expectations of the desired audience.
 - **Recognize and maintain proper project organization**: Ensure efficient development and scalability of solutions.
@@ -60,7 +64,11 @@
 ---
 
 ### PLO4: Recognize professional responsibilities and make informed judgments in computing practice based on legal and ethical principles.
-- Exhibit evidence of professionalism by developing a cohesive body of work, resume, and artist statement, demonstrating the ability to apply historical and contemporary contexts to their own practice.
+- **Exhibit evidence of professionalism by developing a portfolio, resume and artist statement**, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts.
+    - **Evaluate and express a clear, original, and meaningful theme in your work**, demonstrating a strong personal direction in both the subject matter and execution.
+- **Understand and apply ethical principles** related to security, privacy, and the societal impacts of computing solutions.
+
+			
 
 ### PLO5: Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.													
 
