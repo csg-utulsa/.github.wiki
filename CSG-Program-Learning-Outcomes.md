@@ -19,9 +19,6 @@
     - **Develop visual storytelling skills**: Utilize composition, framing, and visual cues to guide viewer understanding and emotion.
     - **Adapt artistic style**: Modify the artistic style to meet project requirements, ranging from realistic to stylized artwork
     - **Utilize industry-standard workflows**: Follow established workflows for asset creation, ensuring compatibility and optimization across platforms.
-
-- **Utilize ideation techniques** (e.g., brainstorming, mind mapping) to generate a wide range of creative solutions to a given problem.
-- **Incorporate interdisciplinary approaches**, including user experience (UX) and human-centered design, to address complex problems in computing and technology.
 - **Evaluate and adapt solutions based on real-world user feedback**, ensuring solutions meet the needs and expectations of the desired audience.
 - **Recognize and maintain proper project organization**: Ensure efficient development and scalability of solutions.
   - **Create and label project folders**: Maintain organization and clarity throughout the development process by creating and labeling folders in the project window.
@@ -39,12 +36,12 @@
   - **Incorporate appropriate sources**: Adhere to formatting guidelines for citations (e.g., academic papers, reports, documentation) to ensure accuracy and integrity in source attribution.
 
 - **Maintain detailed and organized documentation**: Include design documents, asset libraries, and version histories to ensure clarity and facilitate collaboration in game development projects.
-    - **Create comprehensive documentation for asset libraries**: Include usage guidelines, version history, and integration instructions to ensure assets are easily accessible and usable by team members.+  
+    - **Create comprehensive documentation for asset libraries**: Include usage guidelines, version history, and integration instructions to ensure assets are easily accessible and usable by team members.  
 - **Implement effective and concise code commenting practices**: Ensure that code is understandable, maintainable, and well-documented for current and future developers.
   - **Use GitHub issue comments effectively**: Track and communicate progress, setbacks, and completions to facilitate collaboration and transparency within the development process.
 
 - **Effectively communicate design solutions and prototypes**: Use appropriate visual and verbal methods to engage both technical and non-technical stakeholders.
-    - **Present design solutions and project progress**: Use presentations, meetings, and documentation to engage with team members and stakeholders, ensuring clear understanding of the project’s goals and status.
+    - **Present design solutions and project progress**: Use presentations, meetings, and documentation to engage with team members and stakeholders, ensuring a clear understanding of the project’s goals and status.
     - **Translate complex technical concepts**: Ensure all parties understand by simplifying technical language for non-technical stakeholders.
 
 - **Develop design solutions and project documentation**: Use storyboards, animatics, flow charts, design documents, and technical specs to ensure clarity and facilitate collaboration in the design process.
@@ -64,10 +61,12 @@
 ---
 
 ### PLO4: Recognize professional responsibilities and make informed judgments in computing practice based on legal and ethical principles.
-- **Exhibit evidence of professionalism by developing a portfolio, resume and artist statement**, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts.
+- **Exhibit evidence of professionalism by developing a portfolio, resume, and artist statement**, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts.
     - **Evaluate and express a clear, original, and meaningful theme in your work**, demonstrating a strong personal direction in both the subject matter and execution.
 - **Understand and apply ethical principles** related to security, privacy, and the societal impacts of computing solutions.
-
+- **Manage projects from concept to completion,** utilizing effective time management, organization, and planning skills.
+    - **Utilize ideation techniques** (e.g., brainstorming, mind mapping) to generate a wide range of creative solutions to a given problem.
+    - **Incorporate interdisciplinary approaches**, including user experience (UX) and human-centered design, to address complex problems in computing and technology.
 			
 
 ### PLO5: Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.													
