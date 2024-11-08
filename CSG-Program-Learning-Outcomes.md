@@ -63,6 +63,7 @@
 ### PLO4: Recognize professional responsibilities and make informed judgments in computing practice based on legal and ethical principles.
 - **_Exhibit evidence of professionalism by developing a portfolio, resume, and artist statement_**_, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts. **[ART]**_
     - **_Evaluate and express a clear, original, and meaningful theme in your work_** _, demonstrating a strong personal direction in both the subject matter and execution. **[ART]**_
+    - **Create and maintain a portfolio** that demonstrates principles, techniques, and skills applicable to the industry.
 - **Recognize roles and career opportunities within the industry**:
   - **Identify key roles** (e.g., development, design, project management) and required skills across the industries.
   - **Recognize relevant job skills**, career opportunities, and the evolving needs of the industry.
