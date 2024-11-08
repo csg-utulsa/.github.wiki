@@ -9,7 +9,7 @@
 ---
 
 ### PLO2: Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of the program’s discipline.
--**_Demonstrate conceptual and technical competency** within one or more aspects of the visual arts. **[ART]**_   
+-**_Demonstrate conceptual and technical competency_** _within one or more aspects of the visual arts. **[ART]**_   
      - **Apply design principles**: Use principles such as balance, contrast, and color theory to create engaging and functional artwork.
     - **Create and refine digital assets**: Produce textures, models, and animations using industry-standard software like Photoshop and Unity.
     - **Develop visual storytelling skills**: Utilize composition, framing, and visual cues to guide viewer understanding and emotion.
