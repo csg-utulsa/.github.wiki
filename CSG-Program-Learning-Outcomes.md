@@ -117,8 +117,8 @@
 - **Prototype and test game concepts iteratively** using design thinking methods to refine gameplay, mechanics, and user experiences.
 - **Recognize and apply fundamental elements of design** (e.g. design principles, game development techniques, animation principles, etc.)
 - **Acquire fluency in the major discourses in the field** (i.e. game design, game development, game studies, animation, computer graphics, art and design, 3d modeling, etc.)
-  - **_Utilize interdisciplinary knowledge_** _from the creative arts and humanities to design engaging experiences that reflect social, cultural, and historical contexts. **[Quad 1: Creative Arts, Quad 2: Humanities]**_
-  - **_Incorporate scientific principles_** _, ensuring that game development is grounded in sound logic and experimentation. **[Quad 4: Natural and Applied Sciences]**_
+- **_Utilize interdisciplinary knowledge_** _from the creative arts and humanities to design engaging experiences that reflect social, cultural, and historical contexts. **[Quad 1: Creative Arts, Quad 2: Humanities]**_
+- **_Incorporate scientific principles_** _, ensuring that game development is grounded in sound logic and experimentation. **[Quad 4: Natural and Applied Sciences]**_
 - **Apply technical skills**
 - **Evaluate and critique good design solutions**
 
