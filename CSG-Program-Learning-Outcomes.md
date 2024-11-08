@@ -9,7 +9,7 @@
 - **Evaluate the impact of interactive systems (i.e. computing solutions) on the environment, society, and individuals**, considering both local and global implications.
 - **Principles and practices of security and privacy in computing.** 
     - **Identify security risks and privacy concerns within game and simulation environments** (i.e.computing problems) 
-    - ** Apply relevant computing principles and techniques to safeguard** user data and maintain system integrity.
+    - **Apply relevant computing principles and techniques to safeguard** user data and maintain system integrity.
 ---
 
 ### PLO2: Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of the program’s discipline.
