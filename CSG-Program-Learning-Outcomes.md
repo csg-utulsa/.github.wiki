@@ -1,4 +1,14 @@
-## Computer Simulation & Gaming (CSG) Program Learning Outcomes 
+Upon graduation all CSG majors be able to demonstrate the following:
+- PLO1.	Analyze a complex computing problem and apply principles of computing and other relevant disciplines to identify solutions.
+- PLO2.	Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of the program’s discipline.
+- PLO3.	Communicate effectively in a variety of professional contexts.
+- PLO4.	Recognize professional responsibilities and make informed judgments in computing practice based on legal and ethical principles.
+- PLO5.	Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.
+- PLO6.	Apply game design concepts and game development techniques proficiently to create functional games and/or simulations, demonstrating competency in the program's discipline.
+
+Each of these program learning outcome is made up of a subset of student outcomes for each course. The general outcomes (objects) 
+
+---
 
 ### PLO1: Analyze a complex computing problem and apply principles of computing and other relevant disciplines to identify solutions.
 - **Exhibit critical and design thinking**
