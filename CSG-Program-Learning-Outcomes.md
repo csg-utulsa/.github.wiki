@@ -87,8 +87,6 @@
 			
 
 ### PLO5: Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.	
-# Collaboration, Leadership, and Industry Roles
-
 - **Collaborate and communicate effectively within a team**:
   - **Attend and actively participate** in team meetings (in-person and online).
   - **Implement appropriate conflict management techniques** and foster a positive team environment.
