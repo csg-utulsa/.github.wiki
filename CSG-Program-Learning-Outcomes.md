@@ -61,12 +61,22 @@
 ---
 
 ### PLO4: Recognize professional responsibilities and make informed judgments in computing practice based on legal and ethical principles.
-- **Exhibit evidence of professionalism by developing a portfolio, resume, and artist statement**, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts.
+- **_Exhibit evidence of professionalism by developing a portfolio, resume, and artist statement**, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts. **[ART]**_
     - **Evaluate and express a clear, original, and meaningful theme in your work**, demonstrating a strong personal direction in both the subject matter and execution.
 - **Understand and apply ethical principles** related to security, privacy, and the societal impacts of computing solutions.
 - **Manage projects from concept to completion,** utilizing effective time management, organization, and planning skills.
     - **Utilize ideation techniques** (e.g., brainstorming, mind mapping) to generate a wide range of creative solutions to a given problem.
     - **Incorporate interdisciplinary approaches**, including user experience (UX) and human-centered design, to address complex problems in computing and technology.
+- **Apply version control for project management**: Ensure consistency, collaboration, and efficient tracking.
+  - **Implement a version control methodology**: Manage changes and support collaboration across development teams.
+  - **Demonstrate proficiency with version control tools**: Use tools like Git, GitHub, and Perforce for managing code, assets, and project files.
+    - **Understand version control concepts**: Familiarize with branching, commits, merges, and pull requests.
+    - **Create, manage, and track repositories**: Ensure smooth collaboration and project updates.
+    - **Resolve conflicts and manage version histories**: Maintain consistency across the project.
+    - **Use version control platforms**: Leverage GitHub, GitLab, Perforce, etc., for project planning, tracking, and documentation.
+    - **Apply best practices for managing versioned documentation**: Use tools like GitHub Wikis for effective documentation management.
+
+---
 			
 
 ### PLO5: Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.													
