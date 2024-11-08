@@ -1,21 +1,31 @@
 ## Computer Simulation & Gaming (CSG) Program Learning Outcomes 
 
 ### PLO1: Analyze a complex computing problem and apply principles of computing and other relevant disciplines to identify solutions.
-- Exhibit critical and design thinking 
-  - Develop original, creative, and thought-provoking ideas derived from existing knowledge
+- **Exhibit critical and design thinking **
+  - **Develop original, creative, and thought-provoking ideas** derived from existing knowledge
       - Analyze work based on concepts, ideas, techniques, processes, and experiences
       - Evaluate using constructive criticism and methods for critiquing
       - Make revisions based on constructive criticism
-
-
-
+---
 
 ### PLO2: Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of the program’s discipline.
-- Demonstrate conceptual and technical competency within one or more aspect of the visual arts. **[ART]**
+_- **Demonstrate conceptual and technical competency** within one or more aspects of the visual arts. **[ART]**_
+    - **Apply design principles**: Use principles such as balance, contrast, and color theory to create engaging and functional artwork.
+    - **Create and refine digital assets**: Produce textures, models, and animations using industry-standard software like Photoshop and Unity.
+    - **Develop visual storytelling skills**: Utilize composition, framing, and visual cues to guide viewer understanding and emotion.
+    - **Adapt artistic style**: Modify the artistic style to meet project requirements, ranging from realistic to stylized artwork.
+    - **Utilize industry-standard workflows**: Follow established workflows for asset creation, ensuring compatibility and optimization across platforms.
+
 - Utilize ideation techniques (e.g., brainstorming, mind mapping) to generate a wide range of creative solutions to a given problem.
-- Incorporate interdisciplinary approaches, including user experience (UX) and human-centered design, to address complex problems in computing and technology.
-- Evaluate and adapt solutions based on real-world user feedback, ensuring solutions meet the needs and expectations of the desired audience.
-- Recognize and maintain proper project organization 
+- **Incorporate interdisciplinary approaches**, including user experience (UX) and human-centered design, to address complex problems in computing and technology.
+- **Evaluate and adapt solutions based on real-world user feedback**, ensuring solutions meet the needs and expectations of the desired audience.
+- **Recognize and maintain proper project organization**: Ensure efficient development and scalability of solutions.
+  - **Create and label project folders**: Maintain organization and clarity throughout the development process by creating and labeling folders in the project window.
+  - **Group objects in the hierarchy window**: Improve workflow and manage assets and scenes effectively by grouping objects in the hierarchy window.
+  - **Recognize and use Unity Special Folders**: Adhere to Unity’s best practices by using special folders when appropriate for optimal project management.
+  - **Implement proper asset folder structure**: Maintain clear and organized project directories, facilitating team collaboration and ease of access.
+
+
 
 ---
 
