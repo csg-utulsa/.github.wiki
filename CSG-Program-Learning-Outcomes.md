@@ -64,6 +64,10 @@
 - **_Exhibit evidence of professionalism by developing a portfolio, resume, and artist statement_**_, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts. **[ART]**_
     - **_Evaluate and express a clear, original, and meaningful theme in your work_** _, demonstrating a strong personal direction in both the subject matter and execution. **[ART]**_
     - **Create and maintain a portfolio** that demonstrates principles, techniques, and skills applicable to the industry.
+
+- **_Evaluate the social, cultural, and ethical contexts_** _of the field, assessing how these factors influence the creation and use of technologies. **[Quad 3: Social Sciences]**_
+- **_Apply scientific and ethical principles_** _in the field of practice to ensure that solutions meet both professional and societal standards. _[Quad 4: Natural and Applied Sciences]__
+
 - **Recognize roles and career opportunities within the industry**:
   - **Identify key roles** (e.g., development, design, project management) and required skills across the industries.
   - **Recognize relevant job skills**, career opportunities, and the evolving needs of the industry.
@@ -108,5 +112,8 @@
 - **Prototype and test game concepts iteratively** using design thinking methods to refine gameplay, mechanics, and user experiences.
 - **Recognize and apply fundamental elements of design** (e.g. design principles, game development techniques, animation principles, etc.)
 - **Acquire fluency in the major discourses in the field** (i.e. game design, game development, game studies, animation, computer graphics, art and design, 3d modeling, etc.)
+  - **_Utilize interdisciplinary knowledge_** _from the creative arts and humanities to design engaging experiences that reflect social, cultural, and historical contexts. **[Quad 1: Creative Arts, Quad 2: Humanities]**_
+  - **_Incorporate scientific principles_** _, ensuring that game development is grounded in sound logic and experimentation. **[Quad 4: Natural and Applied Sciences]**_
 - **Apply technical skills**
 - **Evaluate and critique good design solutions**
+
