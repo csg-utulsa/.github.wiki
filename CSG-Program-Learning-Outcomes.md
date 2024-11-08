@@ -1,4 +1,4 @@
-# Computer Simulation & Gaming (CSG) Program Learning Outcomes 
+## Computer Simulation & Gaming (CSG) Program Learning Outcomes 
 
 ### PLO1: Analyze a complex computing problem and apply principles of computing and other relevant disciplines to identify solutions.
 
