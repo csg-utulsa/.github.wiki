@@ -64,6 +64,13 @@
 - **_Exhibit evidence of professionalism by developing a portfolio, resume, and artist statement_**_, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts. **[ART]**_
     - **_Evaluate and express a clear, original, and meaningful theme in your work_** _, demonstrating a strong personal direction in both the subject matter and execution. **[ART]**_
 - **Understand and apply ethical principles** related to security, privacy, and the societal impacts of computing solutions.
+- **Recognize roles and career opportunities within the industry**:
+  - Identify key roles (e.g., development, design, project management) and required skills across the industries.
+  - Understand career paths, job opportunities, and the evolving needs of the industry.
+- **Discuss ethical, political, and legal issues in the industry**:
+  - Analyze intellectual property, inclusivity, accessibility, and other ethical considerations in digital content creation.
+  - Evaluate challenges such as privacy concerns, regulatory issues, and the societal impact of digital solutions.
+
 - **Manage projects from concept to completion,** utilizing effective time management, organization, and planning skills.
     - **Utilize ideation techniques** (e.g., brainstorming, mind mapping) to generate a wide range of creative solutions to a given problem.
     - **Incorporate interdisciplinary approaches**, including user experience (UX) and human-centered design, to address complex problems in computing and technology.
