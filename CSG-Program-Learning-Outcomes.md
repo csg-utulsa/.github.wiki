@@ -61,8 +61,8 @@
 ---
 
 ### PLO4: Recognize professional responsibilities and make informed judgments in computing practice based on legal and ethical principles.
-- **_Exhibit evidence of professionalism by developing a portfolio, resume, and artist statement**, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts. **[ART]**_
-    - **Evaluate and express a clear, original, and meaningful theme in your work**, demonstrating a strong personal direction in both the subject matter and execution.
+- **_Exhibit evidence of professionalism by developing a portfolio, resume, and artist statement_**_, locating their own work within historical and contemporary contexts locating their own work within historical and contemporary contexts. **[ART]**_
+    - **_Evaluate and express a clear, original, and meaningful theme in your work_** _, demonstrating a strong personal direction in both the subject matter and execution. **[ART]**_
 - **Understand and apply ethical principles** related to security, privacy, and the societal impacts of computing solutions.
 - **Manage projects from concept to completion,** utilizing effective time management, organization, and planning skills.
     - **Utilize ideation techniques** (e.g., brainstorming, mind mapping) to generate a wide range of creative solutions to a given problem.
