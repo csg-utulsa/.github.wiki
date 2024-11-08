@@ -108,4 +108,5 @@
 - **Prototype and test game concepts iteratively** using design thinking methods to refine gameplay, mechanics, and user experiences.
 - **Recognize and apply fundamental elements of design** (e.g. design principles, game development techniques, animation principles, etc.)
 - **Acquire fluency in the major discourses in the field** (i.e. game design, game development, game studies, animation, computer graphics, art and design, 3d modeling, etc.)
-- ** Apply technical skills**
+- **Apply technical skills**
+- **Evaluate and critique good design solutions**
