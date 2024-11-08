@@ -110,6 +110,13 @@
   - **Understand and articulate the roles** and responsibilities of different team members in the industry (e.g., project managers, developers, designers).
   - **Identify the key skills and competencies** required for specific roles in the field, fostering awareness of industry expectations.
 
+- **Demonstrate the ability to acquire and apply new knowledge** as required in team-based settings, leveraging effective learning strategies to contribute meaningfully to the team's goals.
+    - **Adapt to new tools, technologies, and methodologies as part of a collaborative effort**, fostering continual growth and contribution in professional environments.
+   - **Research, and evaluate, resources** (e.g. tutorials, code repositories, peer-reviewed papers, artificial intelligence) based on their usefulness, accuracy, and ethical ethical considerations.
+     - **Adopt a growth mindset** of continuous learning. Embrace mistakes as learning opportunities and use feedback to improve.  Focus on problem-solving, and self-improvement before seeking external help.
+     - **Iterate based on feedback** from peers and instructors, always considering ethical implications in your approach.
+
+
 ---												
 
 ### PLO6:  Apply game design concepts and game development techniques to create functional games and/or simulations.	
