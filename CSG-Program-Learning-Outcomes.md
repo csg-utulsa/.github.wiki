@@ -86,7 +86,24 @@
 ---
 			
 
-### PLO5: Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.													
+### PLO5: Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.	
+# Collaboration, Leadership, and Industry Roles
+
+- **Collaborate and communicate effectively within a team**:
+  - **Attend and actively participate** in team meetings (in-person and online).
+  - **Implement appropriate conflict management techniques** and foster a positive team environment.
+  - **Recognize and value the contributions** of team members, ensuring an inclusive and collaborative approach.
+
+- **Demonstrate leadership and responsibility**:
+  - **Facilitate team assignment of responsibilities**, ensuring shared work and balanced contributions.
+  - **Take initiative** in project tasks, demonstrating a proactive approach to leadership.
+  - **Contribute meaningfully to the project**, providing insights and solutions that enhance the team’s progress.
+
+- **Understand and recognize roles and skills in the industry**:
+  - **Understand and articulate the roles** and responsibilities of different team members in the industry (e.g., project managers, developers, designers).
+  - **Identify the key skills and competencies** required for specific roles in the field, fostering awareness of industry expectations.
+
+---												
 
 ### PLO6:  Apply game design concepts and game development techniques to create functional games and/or simulations.	
 - Apply design thinking principles to create player-centeric game designs, ensuring that game mechanics, narratives, and interfaces align with player needs and expectations.
