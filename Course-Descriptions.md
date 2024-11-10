@@ -28,12 +28,12 @@ Introduction to 3D game asset creation focusing on best practices for game produ
 Game Systems Development delves into advanced programming techniques and optimization strategies essential for game and simulation development. Focusing on developing various game systems and utilities that enhance the game mechanics and gameplay. Emphasizing modular system development, the course underscores the importance of decoupling scripts to enhance scalability and maintainability. Through hands-on projects and exercises, students will develop their skills in designing, implementing, and optimizing game systems.
 
 ## CSG 4373 3D Visualization of Dynamic Simulations
-`Prerequisites: CSG 3013 / CSG 4283` 
+`Prerequisites: CSG 3013 and CSG 4283` 
 
 3D Visualization of Dynamic Simulations encompasses real-world physics, fluid dynamics, and the integration of real-world data sources. Through a hands-on approach, students will learn to develop advanced 3D models, virtual environments, techniques for motion capture, and 3D scanning to create immersive simulations. By the end of the course, students will have acquired the skills necessary to design and implement dynamic simulations for a variety of implementations, ranging from a variety of implementations, ranging from gaming and entertainment to scientific visualization and virtual prototyping. 
 
 ## CSG 3813 Environmental Storytelling and Level Design
-`Prerequisites: CSG 3013 / CSG 4283 or ART 4283`
+`Prerequisites: CSG 3013 and CSG 4283 (or ART 4283)`
 
 Implementation of world-building techniques for games and animations, with a focus on environmental storytelling to create immersive narratives. This course emphasizes the essential principles of environment theory and level design, exploring their roles in shaping player experiences and enhancing narrative depth. Students will engage with topics such as game balance, polygon modeling, and playtesting. Utilizing an industry-standard game engine, participants will develop practical skills in crafting interactive environments that seamlessly integrate story and gameplay dynamics.
 
