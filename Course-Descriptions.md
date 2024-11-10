@@ -5,7 +5,7 @@ The Bachelor of Science in Computer Simulation and Gaming (B.S.C.S.G.) program a
 >
 
 ## CSG 1003 Game Design Concepts 
-`Block III`
+`QUAD III`
 
 An introduction to the technical and creative aspects of game development. Core principles of game design, including gameplay, game mechanics, game interface, the player-centric approach, and the game development process. Students learn to develop games utilizing industry-standard software.
 
