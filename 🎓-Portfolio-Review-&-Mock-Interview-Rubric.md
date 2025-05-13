@@ -33,7 +33,7 @@
 | Provided clear and complete answers to each interview question |   |
 | Gave logical explanations for their design or technical choices |   |
 | Responses included context beyond “yes” or “no” |   |
-| Connected portfolio pieces to required job skills |   |
+| Highlighted portfolio work that reflects relevant industry capabilities |   |
 | Used appropriate technical terminology accurately |   |
 | Demonstrated a willingness to learn new tools/techniques |   |
 | Demonstrated openness to teamwork and collaboration |   |
