@@ -37,9 +37,9 @@ Provide a brief description of your game, including its core mechanics, objectiv
 **X-Statement:**  
 Craft a short, engaging tagline or statement that encapsulates the game's theme or primary goal (similar to a marketing pitch).
 
-# Game Level Requirements
+# Game Level Featured (Requirements)
 
-List the key requirements for the game levels, including:
+List the key features and/or requirements, such as:
 
 - Minimum number of game levels (e.g., "Minimum of 1 game level").
 - Details about the Heads Up Display (HUD), such as what information it displays (e.g., "Current and high scores").
