@@ -47,7 +47,7 @@ Create an **Asset List Wiki Page** for your game, documenting all assets used in
 #
 ✅ **SUBMISSION CHECKLIST**
 - [ ] Review the Asset List examples
-- [ ] **`Asset List'** wiki page created and follows template
+- [ ] **`Asset List`** wiki page created and follows template
 - [ ] All assets are listed in their own table with the required information
 - [ ] Wiki page saved
 - [ ] URL to wiki page submitted to LMS
