@@ -29,7 +29,7 @@ Maintaining an asset list is a professional standard in game development, ensuri
 | **Intended Use** | Played when the player collects a trash bag |
 | **Status** | Final |
 | **Team Member Responsible** | Stu Dent |
-| **Date Added / Updated** | 2024-02-24 |
+| **Date Added / Updated** | 2024-02-10 |
 | **Version Number** | v1 |
 | **Dependencies** | None |
 | **Approval Status** | ✔️ Approved |
@@ -48,7 +48,7 @@ Maintaining an asset list is a professional standard in game development, ensuri
 | **Intended Use** | Played metal park gate opens and closes |
 | **Status** | Final |
 | **Team Member Responsible** | Dent |
-| **Date Added / Updated** | 2025-10-24 |
+| **Date Added / Updated** | 2024-02-10 |
 | **Version Number** | v1 |
 | **Dependencies** | None |
 | **Approval Status** | 👀 In Review |
@@ -68,7 +68,7 @@ Maintaining an asset list is a professional standard in game development, ensuri
 | **Intended Use** | HUD icon representing collected trash, displayed alongside the counter |
 | **Status** | Final |
 | **Team Member Responsible** | Dent |
-| **Date Added / Updated** | 2025-10-24 |
+| **Date Added / Updated** | 2024-02-10 |
 | **Version Number** | v1 |
 | **Dependencies** | None |
 | **Approval Status** | 👀 In Review |
