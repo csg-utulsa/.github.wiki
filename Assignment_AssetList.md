@@ -24,12 +24,12 @@ Create an **Asset List Wiki Page** for your game, documenting all assets used in
 
 #### 1. Create the Asset List Page
 - In the project Wiki, **create a new page** titled **`Asset List`**.
-- Copy the **[Asset List Table Template](https://github.com/csg-utulsa/.github/wiki/Temp%E2%80%90AssestList#asset-list-template)** provided above into your new page.
+- Copy the **[Asset List Table Template](https://github.com/csg-utulsa/.github/wiki/Temp_AssestList#asset-list-template)** provided above into your new page.
 - Save the page as a blank template; you will fill it in as you document your assets.
 
 #### 2. Inventory and Document Assets
 - Review your project and list **all assets** currently used in your prototype (art, audio, plugins, packages, etc.).
-  - _[See asset list examples](https://github.com/csg-utulsa/.github/wiki/Temp%E2%80%90AssestList#example-asset-list-document)_
+  - _[See asset list examples](https://github.com/csg-utulsa/.github/wiki/Temp_AssestList#example-asset-list-document)_
 - For each asset, complete the corresponding fields in the table (name, type, format, license, intended use, etc.).
 - Include **images or thumbnails** where applicable (for visual assets).
 - Ensure that all **file names follow the proper [asset naming conventions](https://getcreativetoday.com/consistent-game-asset-naming-a-cross-engine-guide/)** and that sources and licenses are correctly cited.
