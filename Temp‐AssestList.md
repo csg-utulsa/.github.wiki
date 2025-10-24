@@ -52,7 +52,7 @@ Maintaining an asset list is a professional standard in game development, ensuri
 | **Version Number** | v1 |
 | **Dependencies** | None |
 | **Approval Status** | 👀 In Review |
-| **Notes** | Collection sound effect; no further modifications required |
+| **Notes** | Play in time with gate animation. |
 
 ## Sprite Assets
 | Trash Bin | Details |
@@ -72,7 +72,7 @@ Maintaining an asset list is a professional standard in game development, ensuri
 | **Version Number** | v1 |
 | **Dependencies** | None |
 | **Approval Status** | 👀 In Review |
-| **Notes** | Collection sound effect; no further modifications required |
+| **Notes** |  |
 
 ---
 
