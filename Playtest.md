@@ -115,7 +115,7 @@ _How player and character interactions shape the experience._
 ---
 
 ## ✏️ Open Feedback
-_Answer the following questions and provide any additional thoughts and suggestions. 
+_Answer the following questions and provide any additional thoughts and suggestions._ 
 
 - What part of the game felt most enjoyable?
 - What part felt confusing, frustrating, or unbalanced?
