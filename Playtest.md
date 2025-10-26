@@ -2,7 +2,7 @@
 
 This critique form uses the **PLAYER Framework** to help you evaluate a game from multiple design perspectives. Each letter represents a different lens through which to view the experience:
 
-- **P- Player Identification:** Who the game is for
+- **P — Player Identification:** Who the game is for
 - **L — Layered Interaction:** How the player interacts with systems and rules
 - **A — Atmosphere:** How visuals, audio, and story create immersion
 - **Y — Yielded Experience:** What emerges from play and player choices
