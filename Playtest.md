@@ -111,3 +111,12 @@ _How player and character interactions shape the experience._
 | The game encouraged collaboration, competition, or meaningful social dynamics.                  |   |   |   |   |   |
 | The game included elements (characters, phrases, art, or mechanics) that felt memorable or iconic beyond gameplay.                  |   |   |   |   |   |
 | Total                                                                                           |   |   |   |   |   |
+
+---
+
+## ✏️ Open Feedback
+_Answer the following questions and provide any additional thoughts and suggestions. 
+
+- What part of the game felt most enjoyable?
+- What part felt confusing, frustrating, or unbalanced?
+- Would you recommend this game? Why or why not? 
