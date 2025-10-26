@@ -1,6 +1,6 @@
 # 📋 PLAYTEST CRITIQUE FORM
 
-This critique form uses the PLAY–ER Framework to help you evaluate a game from multiple design perspectives. Each letter represents a different lens through which to view the experience:
+This critique form uses the **PLAYER Framework** to help you evaluate a game from multiple design perspectives. Each letter represents a different lens through which to view the experience:
 
 - **P- Player Identification:** Who the game is for
 - **L — Layered Interaction:** How the player interacts with systems and rules
