@@ -1,0 +1,112 @@
+# PLAYTEST CRITIQUE FORM
+
+This critique form uses the PLAY–ER Framework to help you evaluate a game from multiple design perspectives. Each letter represents a different lens through which to view the experience:
+
+- **P- Player Identification:** Who the game is for
+- **L — Layered Interaction:** How the player interacts with systems and rules
+- **A — Atmosphere:** How visuals, audio, and story create immersion
+- **Y — Yielded Experience:** What emerges from play and player choices
+- **E — Engagement:** Why the player continues to play
+- **R — Relationships:** How social or narrative interactions influence play
+
+Use the scale below to rate your experience. Be honest and specific; this feedback helps designers understand what’s working and what can be improved.
+
+#### Critiquing Scale:
+|1 = Strongly Disagree|2 = Disagree| 3 = Neutral |4 = Agree |5 = Strongly Agree|
+|---------------------|------------|-------------|----------|----------------- |
+
+---
+
+##🧍 PLAYER IDENTIFICATION
+_How well the game fits its intended player type and skill level._
+
+| Question                                                                                                        | 1 | 2 | 3 | 4 | 5 |
+| --------------------------------------------------------------------------------------------------------------- | - | - | - | - | - |
+| The game’s difficulty felt right for its intended players.                                                      |   |   |   |   |   |
+| The experience matched the kind of fun or motivation the game promised (e.g., mastery, discovery, competition). |   |   |   |   |   |
+| **Total**                                                                                                           |   |   |   |   |   |
+
+
+---
+
+## ⚙️ LAYERED INTERACTION
+_How well the rules, controls, and systems function together._
+
+| Question                                                                                 | 1 | 2 | 3 | 4 | 5 |
+| ---------------------------------------------------------------------------------------- | - | - | - | - | - |
+| The player’s goals were clear and easy to understand.                                    |   |   |   |   |   |
+| The game’s rules were clearly explained.                                                 |   |   |   |   |   |
+| Player actions or controls worked as expected.                                           |   |   |   |   |   |
+| Random or chance elements (dice, cards, timers, etc.) were fair and well implemented.    |   |   |   |   |   |
+| All resources used in the game were clearly defined and handled correctly.               |   |   |   |   |   |
+| All boundaries or limits within the game were clearly defined and enforced.              |   |   |   |   |   |
+| The game responded properly to player actions with no errors or broken systems.          |   |   |   |   |   |
+| Scoring, win/loss conditions, or other success metrics worked correctly throughout play. |   |   |   |   |   |
+| The core gameplay loop (action → feedback → result) functioned consistently.             |   |   |   |   |   |
+| Total                                                                                    |   |   |   |   |   |
+
+---
+
+## 🌍 ATMOSPHERE
+_How well the art, sound, and story create immersion._
+
+| Question                                                                                    | 1 | 2 | 3 | 4 | 5 |
+| ------------------------------------------------------------------------------------------- | - | - | - | - | - |
+| **Visuals / Art**                                                                           |   |   |   |   |   |
+| The art style, colors, and visual design matched the intended tone or theme.                |   |   |   |   |   |
+| Visual cues (layouts, highlights, animations) guided player actions effectively.            |   |   |   |   |   |
+| **Audio / Sound**                                                                           |   |   |   |   |   |
+| Music and sound effects enhanced the mood and supported gameplay.                           |   |   |   |   |   |
+| Audio cues helped communicate player actions or important events clearly.                   |   |   |   |   |   |
+| **Narrative / Story / Theme**                                                               |   |   |   |   |   |
+| Story, dialogue, or flavor text increased immersion and added context.                      |   |   |   |   |   |
+| Narrative elements guided understanding of goals or choices without breaking flow.          |   |   |   |   |   |
+| **UX / Interface / Feedback**                                                               |   |   |   |   |   |
+| Menus, HUDs, prompts, or instructions were clear, readable, and supported immersion         |   |   |   |   |   |
+| Feedback from the interface (visual, audio, or textual) helped players understand outcomes. |   |   |   |   |   |
+| Controls and interactions were intuitive and easy to use.                                   |   |   |   |   |   |
+| Total                                                                                       |   |   |   |   |   |
+
+---
+## 🎮 YIELDED EXPERIENCE
+_What emerged from the player’s choices and interactions._
+
+| Question                                                                                                            | 1 | 2 | 3 | 4 | 5 |
+| ------------------------------------------------------------------------------------------------------------------- | - | - | - | - | - |
+| My choices had noticeable effects or consequences.                                                                  |   |   |   |   |   |
+| The game offered a good balance between challenge and reward.                                                       |   |   |   |   |   |
+| Game outcomes were uncertain enough to allow meaningful decisions and strategy.                                     |   |   |   |   |   |
+| I could discover or try different ways to approach the game.                                                        |   |   |   |   |   |
+| The game included both positive and negative outcomes that affected the player.                                     |   |   |   |   |   |
+| The game’s systems adapted meaningfully to my actions (e.g., difficulty scaling, resource changes, enemy behavior). |   |   |   |   |   |
+| Built-in feedback loops (positive or negative) encouraged learning, mastery, or strategy.                           |   |   |   |   |   |
+| Emergent behaviors (creative strategies or solutions) arose naturally during play.                                  |   |   |   |   |   |
+| Total                                                                                                               |   |   |   |   |   |
+
+---
+
+## 💫 ENGAGEMENT
+_Why the player continues to play._
+
+| Question                                                              | 1 | 2 | 3 | 4 | 5 |
+| --------------------------------------------------------------------- | - | - | - | - | - |
+| The game kept my interest and focus throughout play.                  |   |   |   |   |   |
+| Challenges were meaningful and scaled appropriately to my skill.      |   |   |   |   |   |
+| Rewards or feedback made progress feel satisfying and motivating.     |   |   |   |   |   |
+| Gameplay pacing (action vs. downtime) kept the experience engaging.   |   |   |   |   |   |
+| I would want to play this game again or explore different strategies. |   |   |   |   |   |
+| Total                                                                 |   |   |   |   |   |
+
+---
+
+## 🤝 RELATIONSHIPS
+_How player and character interactions shape the experience._
+
+| Question                                                                                        | 1 | 2 | 3 | 4 | 5 |
+| ----------------------------------------------------------------------------------------------- | - | - | - | - | - |
+| Player-to-player or player-to-character interactions worked as intended.                        |   |   |   |   |   |
+| Social or narrative interactions added depth to the overall experience.                         |   |   |   |   |   |
+| Unexpected interactions (strategies, alliances, emergent behavior) made the game more engaging. |   |   |   |   |   |
+| The game encouraged collaboration, competition, or meaningful social dynamics.                  |   |   |   |   |   |
+| The game included elements (characters, phrases, art, or mechanics) that felt memorable or iconic beyond gameplay.                  |   |   |   |   |   |
+| Total                                                                                           |   |   |   |   |   |
