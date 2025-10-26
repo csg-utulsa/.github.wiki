@@ -17,7 +17,8 @@ Use the scale below to rate your experience. Be honest and specific; this feedba
 
 ---
 
-##🧍 PLAYER IDENTIFICATION
+## 🧍PLAYER IDENTIFICATION
+
 _How well the game fits its intended player type and skill level._
 
 | Question                                                                                                        | 1 | 2 | 3 | 4 | 5 |
