@@ -184,6 +184,7 @@ _Who or what influences the player? Evaluates social and narrative interactions.
 ### Narrative & NPC Influence
 - Story or character interactions influence player decisions or engagement.
 - Narrative cues reinforce game themes or emotional impact.
+- Elements that felt memorable or iconic beyond gameplay, such as characters, phrases, art, or mechanics)
 
 ### Emergent Social & Relationship Effects
 - Unexpected interactions or alliances emerge naturally.
