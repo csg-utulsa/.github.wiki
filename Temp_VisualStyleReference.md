@@ -2,14 +2,14 @@
 A **Visual Style Reference** is a centralized document that defines the **look, mood, and emotional tone** of a project. It serves as a visual guide for the development team, ensuring that everyone shares a unified understanding of the project’s intended aesthetic. This document combines imagery, color, and written analysis to communicate the desired atmosphere and artistic direction.
 
 A well-crafted Visual Style Reference typically includes:
-- A clear visual theme or concept statement that describes the project’s tone and mood
-- A curated mood board showing cohesive imagery that captures the desired style
-- Multiple color palette samples (each with HEX/RGB codes) that align with the intended mood
-- A reflection paragraph explaining the reasoning behind image and color choices
-- Optional fields or sections such as lighting references, texture inspiration, typography samples, or environmental tone guides
-- Embedded or linked references and sources (e.g., Draw.io, Canva, Pinterest boards, Adobe Color palettes)
+- A clear **visual theme or concept statement** that describes the project’s tone and mood
+- A curated **mood board** showing cohesive imagery that captures the desired style
+- Multiple **color palette samples** (each with HEX/RGB codes) that align with the intended mood
+- A **reflection paragraph** explaining the reasoning behind image and color choices
+- Optional fields or sections such as **lighting references, texture inspiration, typography samples, or environmental tone guides**
+- Embedded or linked **references and sources** (e.g., Draw.io, Canva, Pinterest boards, Adobe Color palettes)
 
-Maintaining a Visual Style Reference is a professional standard in visual design and game development. It acts as the foundation for art direction, UI/UX design, and environmental storytelling, ensuring aesthetic consistency throughout the project's production pipeline.
+Maintaining a Visual Style Reference is a professional standard in visual design and game development. It acts as the foundation for **art direction, UI/UX design,** and **environmental storytelling**, ensuring aesthetic consistency throughout the project's production pipeline.
 
 ---
 
