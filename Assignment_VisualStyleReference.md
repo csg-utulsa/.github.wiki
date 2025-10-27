@@ -41,7 +41,7 @@ Create a **Mood Board** and **Color Palette(s)** that capture the visual tone, m
 - Embed or link your mood board to the **`Visual Style Reference`** wiki page. 
 
 #### 3. Create the Color Palettes
-- Using [Adobe Color](https://color.adobe.com/)(or a similar palette generator), **create three color palettes**.
+- Using **[Adobe Color](https://color.adobe.com/)** (or a similar palette generator), **create three color palettes**.
 - Each color palette should consist of **no more than 5 colors**. 
 - Each palette should **include HEX and RGB codes** for all colors.
 - All palettes should reflect the **same intended mood, tone, or theme,** but explore **different color combinations** that could express that vision in unique ways.
