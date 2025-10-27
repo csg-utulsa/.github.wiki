@@ -26,7 +26,7 @@ Create a **Mood Board** and **Color Palette(s)** that capture the visual tone, m
 
 #### 1. Create the Visual Style Reference
 - In the project Wiki, **create a new page** titled **`Visual Style Reference`**.
-- Copy the **[Asset List Table Template](https://github.com/csg-utulsa/.github/wiki/Temp_VisualStyleReference)** provided above into your new page.
+- Copy the **[Visual Style Reference Template](https://github.com/csg-utulsa/.github/wiki/Temp_VisualStyleReference)** provided above into your new page.
 - Save the page as a blank template; you will fill it in as you document your completion of this assignment.
 
 #### 2. Create the Mood Board
