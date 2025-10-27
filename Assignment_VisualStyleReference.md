@@ -12,7 +12,7 @@ Create a **Mood Board** and **Color Palette(s)** that capture the visual tone, m
 #
 
 >[!WARNING]
-> All assignments must adhere to the course **[Assignment Guidelines](https://github.com/csg-utulsa/.github/wiki/Temp_VisualStyleReference)**, including formatting, deliverables, submission process, and deadlines. Assignments that do not follow these guidelines may lose credit.
+> All assignments must adhere to the course **[Assignment Guidelines](https://github.com/csg-utulsa/.github/wiki/Assignment-Guidelines)**, including formatting, deliverables, submission process, and deadlines. Assignments that do not follow these guidelines may lose credit.
 #
 #### 🗂️ ASSIGNMENT DELIVERABLES
 - [ ] **Mood Board**- PDF, image file, or link
@@ -26,7 +26,7 @@ Create a **Mood Board** and **Color Palette(s)** that capture the visual tone, m
 
 #### 1. Create the Visual Style Reference
 - In the project Wiki, **create a new page** titled **`Visual Style Reference`**.
-- Copy the **[Asset List Table Template](https://github.com/csg-utulsa/.github/wiki/Temp_AssestList#asset-list-template)** provided above into your new page.
+- Copy the **[Asset List Table Template](https://github.com/csg-utulsa/.github/wiki/Temp_VisualStyleReference)** provided above into your new page.
 - Save the page as a blank template; you will fill it in as you document your completion of this assignment.
 
 #### 2. Create the Mood Board
