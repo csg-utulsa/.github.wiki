@@ -12,7 +12,7 @@ Create a **Mood Board** and **Color Palette(s)** that capture the visual tone, m
 #
 
 >[!WARNING]
-> All assignments must adhere to the course **[Assignment Guidelines](https://github.com/csg-utulsa/.github/wiki/Assignment-Guidelines)**, including formatting, deliverables, submission process, and deadlines. Assignments that do not follow these guidelines may lose credit.
+> All assignments must adhere to the course **[Assignment Guidelines](https://github.com/csg-utulsa/.github/wiki/Temp_VisualStyleReference)**, including formatting, deliverables, submission process, and deadlines. Assignments that do not follow these guidelines may lose credit.
 #
 #### 🗂️ ASSIGNMENT DELIVERABLES
 - [ ] **Mood Board**- PDF, image file, or link
