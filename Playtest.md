@@ -62,6 +62,11 @@ _How well the art, sound, and story create immersion._
 | **Narrative / Story / Theme**                                                               |   |   |   |   |   |
 | Story, dialogue, or flavor text increased immersion and added context.                      |   |   |   |   |   |
 | Narrative elements guided understanding of goals or choices without breaking flow.          |   |   |   |   |   |
+| The narrative introduction captured my interest and established the story well.             |   |   |   |   |   |
+| The style or tone of the writing matched the story’s theme and setting.                     |   |   |   |   |   |
+| The pacing of the story kept me engaged and wanting more.                                   |   |   |   |   |   |
+| The story enhanced the game without interrupting the play experience.                       |   |   |   |   |   |
+| The narrative provided context that helped me make strategic or interesting decisions.      |   |   |   |   |   |
 | **UX / Interface / Feedback**                                                               |   |   |   |   |   |
 | Menus, HUDs, prompts, or instructions were clear, readable, and supported immersion         |   |   |   |   |   |
 | Feedback from the interface (visual, audio, or textual) helped players understand outcomes. |   |   |   |   |   |
@@ -74,13 +79,16 @@ _What emerged from the player’s choices and interactions._
 
 | Question                                                                                                            | 1 | 2 | 3 | 4 | 5 |
 | ------------------------------------------------------------------------------------------------------------------- | - | - | - | - | - |
-| My choices had noticeable effects or consequences.                                                                  |   |   |   |   |   |
+| My choices had noticeable effects on the gameplay.                                                                  |   |   |   |   |   |
+| My choices felt meaningful and not arbitrary (i.e., random or meaningless).                                         |   |   |   |   |   |
+| The consequences of my choices were clear and easy to follow during the game.                                       |   |   |   |   |   |
 | The game offered a good balance between challenge and reward.                                                       |   |   |   |   |   |
 | Game outcomes were uncertain enough to allow meaningful decisions and strategy.                                     |   |   |   |   |   |
 | I could discover or try different ways to approach the game.                                                        |   |   |   |   |   |
+| I felt rewarded for making good decisions or solving challenges creatively.                                         |   |   |   |   |   |
 | The game included both positive and negative outcomes that affected the player.                                     |   |   |   |   |   |
 | The game’s systems adapted meaningfully to my actions (e.g., difficulty scaling, resource changes, enemy behavior). |   |   |   |   |   |
-| Built-in feedback loops (positive or negative) encouraged learning, mastery, or strategy.                           |   |   |   |   |   |
+| Feedback from my actions (positive or negative) helped me improve or make better choices <br> (i.e., learning, mastery, or strategizing)  in the game.                           |   |   |   |   |   |
 | Emergent behaviors (creative strategies or solutions) arose naturally during play.                                  |   |   |   |   |   |
 | Total                                                                                                               |   |   |   |   |   |
 
@@ -92,6 +100,7 @@ _Why the player continues to play._
 | Question                                                              | 1 | 2 | 3 | 4 | 5 |
 | --------------------------------------------------------------------- | - | - | - | - | - |
 | The game kept my interest and focus throughout play.                  |   |   |   |   |   |
+| Choices and pacing kept the experience engaging.                      |   |   |   |   |   |
 | Challenges were meaningful and scaled appropriately to my skill.      |   |   |   |   |   |
 | Rewards or feedback made progress feel satisfying and motivating.     |   |   |   |   |   |
 | Gameplay pacing (action vs. downtime) kept the experience engaging.   |   |   |   |   |   |
