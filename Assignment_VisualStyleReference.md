@@ -61,7 +61,7 @@ Create a **Mood Board** and **Color Palette(s)** that capture the visual tone, m
 
 ---
 
-## 📤 SUBMITION DETAILS
+## 📤 SUBMISSION DETAILS
 
 1. **Submit the GitHub Wiki Page URL**
 
