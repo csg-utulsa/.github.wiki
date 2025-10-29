@@ -49,7 +49,7 @@ The example above balances **clarity**, **humor**, and **originality**, making i
 
 #### 2. Write Your Razor Statement
 - Begin with a sentence that defines the **type of game** (genre, key mechanic, or player motivation).
-- Compare your game’s concept to a familiar reference (another game, genre, or theme).
+- Compare your game’s concept to a **familiar reference** (another game, genre, or theme).
 - Emphasize the **unique twist or novelty** your game introduces.
 - End with a **catchy tagline** that captures the mood, tone, or humor of the game.
 
