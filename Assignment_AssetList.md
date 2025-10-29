@@ -40,7 +40,7 @@ Create an **Asset List Wiki Page** for your game, documenting all assets used in
 
 ---
 
-## 📤 SUBMITION DETAILS
+## 📤 SUBMISSION DETAILS
 
 1. **Submit the GitHub Wiki Page URL**
 
