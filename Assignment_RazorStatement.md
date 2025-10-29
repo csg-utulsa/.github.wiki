@@ -60,7 +60,7 @@ The example above balances **clarity**, **humor**, and **originality**, making i
 
 ---
 
-## 📤 SUBMITION DETAILS
+## 📤 SUBMISSION DETAILS
 
 1. **Submit the GitHub Wiki Page URL**
 
