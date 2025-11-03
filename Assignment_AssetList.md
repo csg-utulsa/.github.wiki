@@ -20,7 +20,7 @@ Create an **Asset List Wiki Page** for your game, documenting all assets used in
 
 ---
 
-## 📝 ASSIGNMENT INSTRUCITONS
+## 📝 ASSIGNMENT INSTRUCTIONS
 
 #### 1. Create the Asset List Page
 - In the project Wiki, **create a new page** titled **`Asset List`**.
