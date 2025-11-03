@@ -26,12 +26,12 @@ This task will help you learn real-world strategies for personal branding, proje
 
 ---
 
-## 📝 ASSIGNMENT INSTRUCITONS
+## 📝 ASSIGNMENT INSTRUCTIONS
 
-#### 1. Create A Customr GitHub Profile Repository
+#### 1. Create A Custom GitHub Profile Repository
 - **Create a repository** with a **name that matches your GitHub username**.
 - The repository must be **public**.
-- The repository must contains a file named **README.md** in its root.
+- The repository must contain a file named **README.md** in its root.
 
 #### 2. Design Your Custom README
 - Use Markdown to format your README file.
@@ -69,7 +69,7 @@ This task will help you learn real-world strategies for personal branding, proje
 ✅ **SUBMISSION CHECKLIST**
 - [ ] GitHub repository created and public
 - [ ] README file created as the initial profile page
-- [ ] README includes key elements: introduction, links, badges, optional visuals
+- [ ] README includes key elements: introduction, links, badges, and optional visuals
 - [ ] Wiki created with Home page
 - [ ] Placeholder introduction added to Wiki Home page
 - [ ] Repository URL submitted to LMS
