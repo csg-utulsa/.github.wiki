@@ -60,6 +60,7 @@ _How well the art, sound, and story create immersion._
 | Music and sound effects enhanced the mood and supported gameplay.                           |   |   |   |   |   |
 | Audio cues helped communicate player actions or important events clearly.                   |   |   |   |   |   |
 | **Narrative / Story / Theme**                                                               |   |   |   |   |   |
+| The theme or story helped me understand the purpose of the game                             |   |   |   |   |   |
 | Story, dialogue, or flavor text increased immersion and added context.                      |   |   |   |   |   |
 | Narrative elements guided understanding of goals or choices without breaking flow.          |   |   |   |   |   |
 | The narrative introduction captured my interest and established the story well.             |   |   |   |   |   |
