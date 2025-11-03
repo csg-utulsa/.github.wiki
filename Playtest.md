@@ -100,6 +100,7 @@ _Why the player continues to play._
 
 | Question                                                              | 1 | 2 | 3 | 4 | 5 |
 | --------------------------------------------------------------------- | - | - | - | - | - |
+| The length of play felt appropriate for the experience.               |   |   |   |   |   |
 | The game kept my interest and focus throughout play.                  |   |   |   |   |   |
 | Choices and pacing kept the experience engaging.                      |   |   |   |   |   |
 | Challenges were meaningful and scaled appropriately to my skill.      |   |   |   |   |   |
@@ -115,10 +116,11 @@ _How player and character interactions shape the experience._
 
 | Question                                                                                        | 1 | 2 | 3 | 4 | 5 |
 | ----------------------------------------------------------------------------------------------- | - | - | - | - | - |
-| Player-to-player or player-to-character interactions worked as intended.                        |   |   |   |   |   |
+| Player interactions (competition, cooperation, or alliances) worked as intended.                |   |   |   |   |   |
+| Player-to-character interactions worked as intended.                                            |   |   |   |   |   |
 | Social or narrative interactions added depth to the overall experience.                         |   |   |   |   |   |
 | Unexpected interactions (strategies, alliances, emergent behavior) made the game more engaging. |   |   |   |   |   |
-| The game encouraged collaboration, competition, or meaningful social dynamics.                  |   |   |   |   |   |
+| The game encouraged fair and meaningful interaction between players.                            |   |   |   |   |   |
 | The game included elements (characters, phrases, art, or mechanics) that felt memorable or iconic beyond gameplay.                  |   |   |   |   |   |
 | Total                                                                                           |   |   |   |   |   |
 
