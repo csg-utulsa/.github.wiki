@@ -39,7 +39,7 @@ The example above balances **clarity**, **humor**, and **originality**, making i
 
 ---
 
-## 📝 ASSIGNMENT INSTRUCITONS
+## 📝 ASSIGNMENT INSTRUCTIONS
 
 #### 1. Create the Razor Statement Page
 - In the project Wiki, **create a new page** titled **`Razor Statement`**.
