@@ -41,7 +41,7 @@ _How well the rules, controls, and systems function together._
 | Random or chance elements (dice, cards, timers, etc.) were fair and well implemented.    |   |   |   |   |   |
 | All resources used in the game were clearly defined and handled correctly.               |   |   |   |   |   |
 | All boundaries or limits within the game were clearly defined and enforced.              |   |   |   |   |   |
-| The game responded properly to player actions with no errors or broken systems.          |   |   |   |   |   |
+| The game was free of broken systems or unclear results.                                  |   |   |   |   |   |
 | Scoring, win/loss conditions, or other success metrics worked correctly throughout play. |   |   |   |   |   |
 | The core gameplay loop (action → feedback → result) functioned consistently.             |   |   |   |   |   |
 | Total                                                                                    |   |   |   |   |   |
