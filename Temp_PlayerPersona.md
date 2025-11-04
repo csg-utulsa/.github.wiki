@@ -1,0 +1,2 @@
+
+Creating a **Player Persona **and defining **Player Experience Goals** for your game early not only clarifies who your game is for but also why it will engage them and how your design supports their motivations. The persona and experience goals you develop will later guide decisions in your mechanics, engagement, and testing phases.
