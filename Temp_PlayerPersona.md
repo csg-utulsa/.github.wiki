@@ -18,11 +18,12 @@ Player Persona Template
 Use the structure below as a template for your Player Persona
 
 ```markdown
+# Player Persona 
 
-| Game Title:                                        | Player background                          | 
-| -------------------------------------------------- | ------------------------------------------ |
-| Player Name and Image                              | Demographics (e.g, gender, age, education, location, etc.)  |
-| **Accessibility Needs:**                           | **Favorite Games:**                        |
-| **Gamer Motivations:**                             | **Frustrations with Existing Games:**      |
-| **Player Experience Goals:**                       | **Needs and Expectations**                 | 
+| Game Title:                                | Player background                          | 
+| ------------------------------------------ | ------------------------------------------ |
+| Player Name and Image                      | Demographics (e.g, gender, age, education, location, etc.)  |
+| **Accessibility Needs:**                   | **Favorite Games:**                        |
+| **Gamer Motivations:**                     | **Frustrations with Existing Games:**      |
+| **Player Experience Goals:**               | **Needs and Expectations**                 | 
 ```
