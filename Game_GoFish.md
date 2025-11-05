@@ -57,6 +57,7 @@ Players aim to collect the most “schools of fish” (sets of four cards of the
       - If you draw the card you asked for, you get another turn.
       - If not, your turn ends. 
 3. Whenever you have collected four of a kind, immediately lay the set face up in front of you.
+4. When your turn ends, the next player (clockwise) takes their turn.
 
 #
 
