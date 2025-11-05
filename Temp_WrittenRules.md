@@ -37,21 +37,43 @@ _List all:_
 
 ## Rules / Procedures
 _Step-by-step instructions on how to play; which includes:_ 
-- **Resource Setup:** how to arrange, deal, or distribute resources (e.g, cards, tokens, etc.)
+
+### Resource Setup:
+_How to arrange, deal, or distribute resources (e.g, cards, tokens, etc.)_
+
 #
-- **Turn Order:** who goes first, second, etc.
+
+### Turn Order:
+_Who goes first, second, etc._
+
 #
-- **Actions and Restrictions:** what players can and cannot do, and when
+
+### Actions and Restrictions:
+_What players can and cannot do, and when_
+
 #
-- **Boundaries:** any limitations such as time, resources, movement, or other rules
+### Boundaries:
+_Any limitations such as time, resources, movement, or other rules_
+
 #
-- **Conflict:** who or what players are at odds with — other players, the game system, or the boundaries
+
+### Conflict:
+_Who or what players are at odds with — other players, the game system, or the boundaries_
 
 ---
 ## Challenges, Choices & Concesequences
-- **Challenges**: What obstacles or difficulties do players face?
-- **Choices**: Where do players have meaningful decisions?
-- **Consequences**: What happens as a result of choices?
+### Challenges: 
+_What obstacles or difficulties do players face?_
+
+#
+
+### Choices: 
+_Where do players have meaningful decisions?_
+
+#
+
+### Consequences: 
+_What happens as a result of choices?_
 
 ---
 ## Outcomes / Win Condition
