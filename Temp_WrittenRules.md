@@ -1,6 +1,6 @@
-# Game Rules Template
+**Game Rules Template**
 
-## Game Title
+# Game Title
 
 ---
 
