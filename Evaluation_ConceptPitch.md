@@ -9,7 +9,7 @@ Use the scale below to rate your experience. Be honest and specific; this feedba
 ---
 
 ## 📝 INITIAL CONCEPT DOCUMENT
-| Question                                                                                            | 1 | 2 | 3 | 4 | 5 |
+|                                                                                      | 1 | 2 | 3 | 4 | 5 |
 | --------------------------------------------------------------------------------------------------- | - | - | - | - | - |
 | The executive summary clearly communicated the game’s core idea and purpose.                        |   |   |   |   |   |
 | The vision statement clearly described the intended impact or player experience.                    |   |   |   |   |   |
@@ -21,7 +21,7 @@ Use the scale below to rate your experience. Be honest and specific; this feedba
 | Total                                                                                               |   |   |   |   |   |
 
 ## 👤 NONVERBAL DELIVERY
-| Question                                                                                           | 1 | 2 | 3 | 4 | 5 |
+|                                                                                          | 1 | 2 | 3 | 4 | 5 |
 | -------------------------------------------------------------------------------------------------- | - | - | - | - | - |
 | The presenters were dressed appropriately.                                                         |   |   |   |   |   |
 | The presenters were on time and prepared.                                                          |   |   |   |   |   |
@@ -30,7 +30,7 @@ Use the scale below to rate your experience. Be honest and specific; this feedba
 | Total                                                                                              |   |   |   |   |   |
 
 ## 🗣️ VERBAL DELIVERY
-| Question                                                                       | 1 | 2 | 3 | 4 | 5 |
+|                                                                       | 1 | 2 | 3 | 4 | 5 |
 | ------------------------------------------------------------------------------ | - | - | - | - | - |
 | The presenters used clear and appropriate voice projection.                    |   |   |   |   |   |
 | The presenters used proper language and terminology.                           |   |   |   |   |   |
@@ -38,7 +38,7 @@ Use the scale below to rate your experience. Be honest and specific; this feedba
 | Total                                                                          |   |   |   |   |   |
 
 ## 👥 AUDIENCE ORIENTATION
-| Question                                                            | 1 | 2 | 3 | 4 | 5 |
+|                                                         | 1 | 2 | 3 | 4 | 5 |
 | ------------------------------------------------------------------- | - | - | - | - | - |
 | The presenters adapted their delivery to fit the audience.          |   |   |   |   |   |
 | The presenters handled audience questions clearly and respectfully. |   |   |   |   |   |
