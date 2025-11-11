@@ -8,7 +8,8 @@ Use the scale below to rate your experience. Be honest and specific; this feedba
 
 ---
 
-## 📝 INITIAL CONCEPT DOCUMENT| Question                                                                                            | 1 | 2 | 3 | 4 | 5 |
+## 📝 INITIAL CONCEPT DOCUMENT
+| Question                                                                                            | 1 | 2 | 3 | 4 | 5 |
 | --------------------------------------------------------------------------------------------------- | - | - | - | - | - |
 | The executive summary clearly communicated the game’s core idea and purpose.                        |   |   |   |   |   |
 | The vision statement clearly described the intended impact or player experience.                    |   |   |   |   |   |
