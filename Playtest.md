@@ -38,12 +38,19 @@ _How well the rules, controls, and systems function together._
 | The player’s goals were clear and easy to understand.                                    |   |   |   |   |   |
 | The game’s rules were clearly explained.                                                 |   |   |   |   |   |
 | Player actions or controls worked as expected.                                           |   |   |   |   |   |
+| Player movement felt smooth and responsive.                                           |   |   |   |   |   |
 | Random or chance elements (dice, cards, timers, etc.) were fair and well implemented.    |   |   |   |   |   |
 | All resources used in the game were clearly defined and handled correctly.               |   |   |   |   |   |
 | All boundaries or limits within the game were clearly defined and enforced.              |   |   |   |   |   |
 | The game was free of broken systems or unclear results.                                  |   |   |   |   |   |
 | Scoring, win/loss conditions, or other success metrics worked correctly throughout play. |   |   |   |   |   |
 | The core gameplay loop (action → feedback → result) functioned consistently.             |   |   |   |   |   |
+| Combat felt clear, balanced, and responsive.                                             |   |   |   |   |   |
+| The camera followed gameplay clearly and did not interfere with control.                 |   |   |   |   |   |
+| The map size felt appropriate for the game objectives and pacing.                        |   |   |   |   |   |
+| Level design supported clear navigation and goals.                                       |   |   |   |   |   |
+| Level layout was easy to understand and visually clear.                                  |   |   |   |   |   |
+| Game actions (such as abilities) clearly showed when they could be used again.           |   |   |   |   |   |
 | Total                                                                                    |   |   |   |   |   |
 
 ---
@@ -56,13 +63,16 @@ _How well the art, sound, and story create immersion._
 | **Visuals / Art**                                                                           |   |   |   |   |   |
 | The art style, colors, and visual design matched the intended tone or theme.                |   |   |   |   |   |
 | Visual cues (layouts, highlights, animations) guided player actions effectively.            |   |   |   |   |   |
+| Character designs fit the game’s world and style.                                           |   |   |   |   |   |
+| The game’s logo fit the style and theme of the game.                                        |   |   |   |   |   |
+| The level design made it easy to understand where to go and what to do.                     |   |   |   |   |   |
 | **Audio / Sound**                                                                           |   |   |   |   |   |
 | Music and sound effects enhanced the mood and supported gameplay.                           |   |   |   |   |   |
 | Audio cues helped communicate player actions or important events clearly.                   |   |   |   |   |   |
 | **Narrative / Story / Theme**                                                               |   |   |   |   |   |
 | The theme or story helped me understand the purpose of the game                             |   |   |   |   |   |
 | Story, dialogue, or flavor text increased immersion and added context.                      |   |   |   |   |   |
-| Narrative elements guided understanding of goals or choices without breaking flow.          |   |   |   |   |   |
+| Narrative elements guided the understanding of goals or choices without breaking the flow.  |   |   |   |   |   |
 | The narrative introduction captured my interest and established the story well.             |   |   |   |   |   |
 | The style or tone of the writing matched the story’s theme and setting.                     |   |   |   |   |   |
 | The pacing of the story kept me engaged and wanting more.                                   |   |   |   |   |   |
@@ -104,6 +114,7 @@ _Why the player continues to play._
 | The game kept my interest and focus throughout play.                  |   |   |   |   |   |
 | Choices and pacing kept the experience engaging.                      |   |   |   |   |   |
 | Challenges were meaningful and scaled appropriately to my skill.      |   |   |   |   |   |
+| The boss fight provided a clear and satisfying challenge.             |   |   |   |   |   |
 | Rewards or feedback made progress feel satisfying and motivating.     |   |   |   |   |   |
 | Gameplay pacing (action vs. downtime) kept the experience engaging.   |   |   |   |   |   |
 | I would want to play this game again or explore different strategies. |   |   |   |   |   |
@@ -117,6 +128,7 @@ _How player and character interactions shape the experience._
 | Question                                                                                        | 1 | 2 | 3 | 4 | 5 |
 | ----------------------------------------------------------------------------------------------- | - | - | - | - | - |
 | Player interactions (competition, cooperation, or alliances) worked as intended.                |   |   |   |   |   |
+| Multiplayer features worked well and were enjoyable.                                            |   |   |   |   |   |
 | Player-to-character interactions worked as intended.                                            |   |   |   |   |   |
 | Social or narrative interactions added depth to the overall experience.                         |   |   |   |   |   |
 | Unexpected interactions (strategies, alliances, emergent behavior) made the game more engaging. |   |   |   |   |   |
