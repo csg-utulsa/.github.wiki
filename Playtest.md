@@ -42,7 +42,7 @@ _How well the rules, controls, and systems function together._
 | Random or chance elements (dice, cards, timers, etc.) were fair and well implemented.    |   |   |   |   |   |
 | All resources used in the game were clearly defined and handled correctly.               |   |   |   |   |   |
 | All boundaries or limits within the game were clearly defined and enforced.              |   |   |   |   |   |
-| The game was free of broken systems or unclear results.                                  |   |   |   |   |   |
+| The game was free of bugs, errors, glitches, broken systems, or unclear results.         |   |   |   |   |   |
 | Scoring, win/loss conditions, or other success metrics worked correctly throughout play. |   |   |   |   |   |
 | The core gameplay loop (action → feedback → result) functioned consistently.             |   |   |   |   |   |
 | Combat felt clear, balanced, and responsive.                                             |   |   |   |   |   |
@@ -65,6 +65,7 @@ _How well the art, sound, and story create immersion._
 | Visual cues (layouts, highlights, animations) guided player actions effectively.            |   |   |   |   |   |
 | Character designs fit the game’s world and style.                                           |   |   |   |   |   |
 | The game’s logo fit the style and theme of the game.                                        |   |   |   |   |   |
+| The level’s appearance and details matched the theme of the game.                           |   |   |   |   |   |
 | The level design made it easy to understand where to go and what to do.                     |   |   |   |   |   |
 | **Audio / Sound**                                                                           |   |   |   |   |   |
 | Music and sound effects enhanced the mood and supported gameplay.                           |   |   |   |   |   |
@@ -101,6 +102,7 @@ _What emerged from the player’s choices and interactions._
 | The game’s systems adapted meaningfully to my actions (e.g., difficulty scaling, resource changes, enemy behavior). |   |   |   |   |   |
 | Feedback from my actions (positive or negative) helped me improve or make better choices <br> (i.e., learning, mastery, or strategizing)  in the game.                           |   |   |   |   |   |
 | Emergent behaviors (creative strategies or solutions) arose naturally during play.                                  |   |   |   |   |   |
+| The boss fight provided a clear and satisfying challenge.                                                           |   |   |   |   |   |
 | Total                                                                                                               |   |   |   |   |   |
 
 ---
@@ -114,7 +116,6 @@ _Why the player continues to play._
 | The game kept my interest and focus throughout play.                  |   |   |   |   |   |
 | Choices and pacing kept the experience engaging.                      |   |   |   |   |   |
 | Challenges were meaningful and scaled appropriately to my skill.      |   |   |   |   |   |
-| The boss fight provided a clear and satisfying challenge.             |   |   |   |   |   |
 | Rewards or feedback made progress feel satisfying and motivating.     |   |   |   |   |   |
 | Gameplay pacing (action vs. downtime) kept the experience engaging.   |   |   |   |   |   |
 | I would want to play this game again or explore different strategies. |   |   |   |   |   |
