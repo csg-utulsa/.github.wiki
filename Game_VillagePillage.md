@@ -123,9 +123,9 @@ Be the first player to upgrade your village into a kingdom by purchasing all thr
 ---
 ## Outcomes / Win Condition
 - The first player to purchase all three Relics wins the game and becomes the true ruler of the realm!
-  - the Scepter (8 turnips)
+  - Scepter (8 turnips)
   - Crown (9 turnips)
-  - Throne (10 turnips) — 
+  - Throne (10 turnips)
 
 ---
 
