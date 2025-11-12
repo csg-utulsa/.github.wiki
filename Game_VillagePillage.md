@@ -9,7 +9,10 @@ _“Harvest turnips, steal from your neighbors, and race to build your kingdom!�
 
 **Premise:** 
 
-Players become anglers, casting their lines into a sea of cards to “catch” matching sets. Using memory and a bit of strategy, players ask each other for the cards they need, hoping to reel in complete “schools” before their opponents do.
+Play as the leader of a small village striving to become a kingdom.
+Manage your villagers to farm, trade, defend, and raid against rival settlements.
+Turnips are your currency, walls protect them, and clever raiding can shift power.
+The first to gather all three Relics (Scepter, Crown, and Throne) claims the title of ruler of the realm.
 
 ---
 
