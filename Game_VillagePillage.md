@@ -39,7 +39,7 @@ Be the first player to upgrade your village into a kingdom by purchasing all thr
   - ⚔️ Raider
   - 💰 Merchant
 - 40-60 Turnip tokens (the main currency)
-- 3 Relic tokens (Scepter, Crown, Throne) * 5
+- 5 of each Relic tokens (Scepter, Crown, Throne)
 - 5 Bank/Vault card per player
 - 20 market cards
 - Optional: Coin or token for Chicken flips (used to break ties)
