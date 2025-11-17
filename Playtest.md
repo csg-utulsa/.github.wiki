@@ -64,7 +64,8 @@ _How well the art, sound, and story create immersion._
 | ------------------------------------------------------------------------------------------- | - | - | - | - | - |
 | **Visuals / Art**                                                                           |   |   |   |   |   |
 | The art style, colors, and visual design matched the intended tone or theme.                |   |   |   |   |   |
-| Visual cues (layouts, highlights, animations) guided player actions effectively.            |   |   |   |   |   |
+| Visual cues (layouts, highlights, animations) effectively guided player actions.            |   |   |   |   |   |
+| The game board/card layout was clear and easy to understand.                                |   |   |   |   |   |
 | Character designs fit the game’s world and style.                                           |   |   |   |   |   |
 | The game’s logo fit the style and theme of the game.                                        |   |   |   |   |   |
 | The level’s appearance and details matched the theme of the game.                           |   |   |   |   |   |
@@ -157,3 +158,6 @@ _Answer the following questions and provide any additional thoughts and suggesti
 - What part of the game felt most enjoyable?
 - What part felt confusing, frustrating, or unbalanced?
 - Would you recommend this game? Why or why not? 
+- Was the art style appealing and appropriate for the game?
+- Were there any bugs, glitches, or broken features?
+    - If so, where and when did you encounter them?
