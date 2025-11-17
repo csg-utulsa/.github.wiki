@@ -37,8 +37,9 @@ _How well the rules, controls, and systems function together._
 | ---------------------------------------------------------------------------------------- | - | - | - | - | - |
 | The player’s goals were clear and easy to understand.                                    |   |   |   |   |   |
 | The game’s rules were clearly explained.                                                 |   |   |   |   |   |
+| Rules clearly communicated what actions the player could or could not take.              |   |   |   |   |   |
 | Player actions or controls worked as expected.                                           |   |   |   |   |   |
-| Player movement felt smooth and responsive.                                           |   |   |   |   |   |
+| Player movement felt smooth and responsive.                                              |   |   |   |   |   |
 | Random or chance elements (dice, cards, timers, etc.) were fair and well implemented.    |   |   |   |   |   |
 | All resources used in the game were clearly defined and handled correctly.               |   |   |   |   |   |
 | All boundaries or limits within the game were clearly defined and enforced.              |   |   |   |   |   |
@@ -119,6 +120,7 @@ _Why the player continues to play._
 | Rewards or feedback made progress feel satisfying and motivating.     |   |   |   |   |   |
 | Gameplay pacing (action vs. downtime) kept the experience engaging.   |   |   |   |   |   |
 | I would want to play this game again or explore different strategies. |   |   |   |   |   |
+| The game showed clear evidence of thoughtful design and iteration.    |   |   |   |   |   |
 | Total                                                                 |   |   |   |   |   |
 
 ---
@@ -133,9 +135,18 @@ _How player and character interactions shape the experience._
 | Player-to-character interactions worked as intended.                                            |   |   |   |   |   |
 | Social or narrative interactions added depth to the overall experience.                         |   |   |   |   |   |
 | Unexpected interactions (strategies, alliances, emergent behavior) made the game more engaging. |   |   |   |   |   |
-| The game encouraged fair and meaningful interaction between players.                            |   |   |   |   |   |
+| The game encouraged fair and meaningful interaction among players.                            |   |   |   |   |   |
 | The game included elements (characters, phrases, art, or mechanics) that felt memorable or iconic beyond gameplay.                  |   |   |   |   |   |
 | Total                                                                                           |   |   |   |   |   |
+
+---
+
+### 🎲 Play Matrix (Skill vs. Chance / Mental vs. Physical)
+
+|                   | **Skill-Based** (player mastery) | **Chance-Based** (randomness / luck) |
+|-------------------|----------------------------------|--------------------------------------|
+| **Mental** (thinking, strategy)   | ☐ Mental–Skill       | ☐ Mental–Chance       |
+| **Physical** (coordination, speed)| ☐ Physical–Skill     | ☐ Physical–Chance     |
 
 ---
 
