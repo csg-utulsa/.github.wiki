@@ -44,6 +44,7 @@ _How well the rules, controls, and systems function together._
 | All resources used in the game were clearly defined and handled correctly.               |   |   |   |   |   |
 | All boundaries or limits within the game were clearly defined and enforced.              |   |   |   |   |   |
 | The game was free of bugs, errors, glitches, broken systems, or unclear results.         |   |   |   |   |   |
+| The game was free of contradictions, unclear rules, or broken systems.                   |   |   |   |   |   |
 | Scoring, win/loss conditions, or other success metrics worked correctly throughout play. |   |   |   |   |   |
 | The core gameplay loop (action → feedback → result) functioned consistently.             |   |   |   |   |   |
 | Combat felt clear, balanced, and responsive.                                             |   |   |   |   |   |
