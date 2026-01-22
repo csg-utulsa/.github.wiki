@@ -54,13 +54,14 @@ Rider is now connected to your GitHub account.
 
 ## 4️⃣ Copy the Correct GitHub Repository URL
 
-> ⚠️ **Do NOT copy the URL from the browser address bar**
+>[!CAUTION]
+>**Do NOT copy the URL from the browser address bar**
 
 1. Open your repository on **GitHub**
 2. Click the green **Code** button
 3. Ensure **HTTPS** is selected
 4. Click **Copy** to copy the repository URL
-  - *Example: `https://github.com/username/repository-name.git`*
+   - *Example: `https://github.com/username/repository-name.git`*
 
 
 5. Paste this URL into the **URL** field in JetBrains Rider
@@ -69,7 +70,7 @@ Rider is now connected to your GitHub account.
 
 ## 5️⃣ Set the Project Directory
 
->[!WARRNING]
+>[!WARNING]
 > **Do NOT leave the directory set to the default location**
 
 1. In Rider, set the **Directory** field to a location you can easily find
